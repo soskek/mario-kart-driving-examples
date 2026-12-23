@@ -1,6 +1,6 @@
 # Driving in Mario Kart World
 
-[日本語](README.md)
+[日本語](README.md) · [Building an AI Driver for Mario Kart World](https://soskek.github.io/blog/posts/mario-kart-world/en/) (blog)
 
 These two examples come from my AI drivers for Time Trials on Moo Moo Meadows. One steers using the minimap. The other takes a shortcut by jumping off a tree to clear a fence.
 

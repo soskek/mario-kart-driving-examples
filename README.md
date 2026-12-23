@@ -1,6 +1,6 @@
 # マリオカート ワールドの自動運転
 
-[English](README.en.md)
+[English](README.en.md) · [マリオカートワールドの自動運転AIの作成](https://soskek.github.io/blog/posts/mario-kart-world/)（ブログ）
 
 モーモーカントリーのタイムアタックで使った自動運転AIから、ミニマップでハンドルを切る部分と、木の横で跳んで柵を越える部分を抜き出しました。
 
